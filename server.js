@@ -9,7 +9,7 @@ const cors = require('cors');
 
 const mountRoutes = require('./routes'); 
 const bodyParser= require('body-parser')
-
+const routes=require('./api/fruits/index')
 const app = express();
 
 // cors
@@ -33,9 +33,12 @@ process.env.TZ = 'Asia/Calcutta';
 
 app.get('/', (req, res, next) => {
   res.send('Hello from Node API Server');
+  next();
 }); 
 
-const PORT = process.env.PORT || 3000;
+app.use("/v1", routes);
+
+const PORT = process.env.PORT || 3001;
 
 app.listen(PORT, () => {
   console.log(`Server listening on port ${PORT}`);

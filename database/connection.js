@@ -8,8 +8,8 @@
 const connectionString ={
   user: 'postgres',
   host: '172.16.1.200',
-  database: 'dbRegistration',
-  password: 'postgres',
+  database: 'jrfruits_local',
+  password: 'goms163',
   port: 5432,
 }
 

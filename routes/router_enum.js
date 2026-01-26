@@ -1,5 +1,5 @@
 module.exports = {
     RouterEnum :{
-        registration : '/registration'
+        fruits : '/fruits'
     }   
 }

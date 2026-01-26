@@ -4,13 +4,12 @@
  Date    : 14-08-2023
  Purpose : Routing
  * ********************** */
-
 var express = require('express');
 const bodyParser = require('body-parser'); 
 const Router = require('./router_enum');
 
 module.exports = app => {
-  app.use(Router.RouterEnum.registration, require('../api/registration'));
+  app.use(Router.RouterEnum.fruits, require('../api/fruits'));
   app.use(express.static('images/pdf')); 
   app.use(express.static('images')); 
 }
